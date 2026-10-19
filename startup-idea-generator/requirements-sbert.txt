@@ -1,0 +1,4 @@
+# OPTIONAL: semantic (SBERT) competitor matching. Heavy download (PyTorch).
+# Use locally, in Codespaces, or on Hugging Face Spaces - NOT on Streamlit Community Cloud's free tier.
+-r requirements.txt
+sentence-transformers>=3.0

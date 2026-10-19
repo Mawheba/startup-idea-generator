@@ -1,0 +1,282 @@
+{
+  "food_beverage": {
+    "label": "Food & beverage (café, bakery, cloud kitchen, snacks)",
+    "keywords": ["coffee","cafe","café","tea","restaurant","bakery","cake","food","kitchen","snack","juice","catering","tiffin","biryani","pizza","dessert","ice cream","bar","canteen","chai"],
+    "trend_keywords": ["coffee shop", "cafe"],
+    "problem": "Gives people a convenient place or service to get fresh food and drinks, and (for cafés) a space to meet or work.",
+    "feasibility": "Feasible, but a physical outlet needs capital for premises, equipment and stock before the first sale. Footfall and location matter more than the menu.",
+    "challenges": ["High fixed costs (rent, staff, equipment) before revenue is proven", "Crowded market with chains and local cafés", "Thin margins and wastage of perishable stock", "Several licences needed before opening (food safety, local permits)"],
+    "zero_budget_viability": "limited",
+    "zero_budget_summary": "A physical café cannot honestly be opened at ₹0: rent deposit, equipment and ingredients are unavoidable. At ₹0 the realistic path is a small, pre-order or partnership-based start that earns the first capital.",
+    "capital": {"min_inr": 400000, "typical_max_inr": 2500000, "status": "planning estimate (NOT verified)", "basis": "Rough range for a small takeaway/kiosk up to a small seated café. Rent, city and equipment choices change this a lot. Collect real quotes before committing."},
+    "allocation": {"Equipment": 30, "Premises deposit & fit-out": 25, "Licences & registration": 3, "Opening inventory": 12, "Marketing": 8, "Working capital (3 months)": 17, "Contingency": 5},
+    "business_models": [
+      {"name": "Pre-order / home-based micro-kitchen", "revenue": "Customers pay in advance for a small menu (e.g. cold coffee, snacks, bakes); you buy ingredients from the advances.", "fits": ["zero", "below_minimum"]},
+      {"name": "Pop-up / kiosk / shop-in-shop revenue share", "revenue": "Sell inside an existing café, office or college canteen and share revenue, avoiding your own rent.", "fits": ["zero", "below_minimum", "tight"]},
+      {"name": "Small takeaway counter", "revenue": "Per-cup and per-snack sales from a compact outlet near offices, colleges or transit points.", "fits": ["tight", "comfortable"]},
+      {"name": "Full seated café with delivery listings", "revenue": "Dine-in, takeaway and delivery-app sales plus add-ons such as merchandise or beans.", "fits": ["comfortable"]}
+    ],
+    "zero_budget_paths": [
+      {"action": "Validate demand with a Google Form and WhatsApp/Instagram poll among 30+ target customers", "cost_type": "free", "note": "Only needs your time."},
+      {"action": "Take pre-orders and use customer advances to buy ingredients for a very small menu", "cost_type": "free", "note": "Uses customers' money, not yours. Needs customers who trust you; start with people you know."},
+      {"action": "Propose a pop-up or revenue-share arrangement to an existing café, office canteen or college", "cost_type": "needs_approval", "note": "Depends on the owner agreeing. No rent for you, but they take a share."},
+      {"action": "Register to sell food (food-safety registration) before selling packed or cooked food", "cost_type": "fee", "note": "Mandatory for food businesses. The government fee is small but not zero; confirm current fee on the official portal."},
+      {"action": "Work or intern at a café for a few months to learn operations and save starting capital", "cost_type": "free", "note": "Earns income instead of spending it."},
+      {"action": "Apply for credit-linked support (e.g. PMEGP or Mudra) once you have a project report", "cost_type": "needs_approval", "note": "Depends on eligibility and bank approval. Not guaranteed."}
+    ],
+    "low_budget_paths": [
+      {"action": "Start with one product (e.g. cold brew or filter coffee) from a rented kiosk slot or borrowed kitchen", "cost_type": "needs_money", "note": "Buy only essential equipment second-hand where safe."},
+      {"action": "List on delivery apps only after your food-safety registration is in place", "cost_type": "needs_approval", "note": "Platforms usually ask for the food-safety number."}
+    ],
+    "validation_steps": ["Count footfall at your target location at three different times of day", "Taste-test your menu with 20+ people and record feedback", "Visit 5 nearby competitors and note price, rush hours and what is missing"],
+    "marketing": {
+      "free": ["Google Business Profile listing (free) once you have a location", "Instagram Reels showing preparation and menu", "WhatsApp broadcast to a customer list with opt-in", "Ask early customers for Google reviews"],
+      "low_cost": ["Printed menu/QR and a banner", "Small sampling or loyalty-card offers", "Local micro-influencer tie-ups paid in product"],
+      "offline": ["Tie-ups with nearby offices, gyms and colleges", "Flyers and stand-ups near the outlet", "Weekend tastings or events"]
+    },
+    "risks": [
+      {"risk": "Cash runs out before break-even", "solution": "Keep 3 months of working capital; start with a limited menu; track daily sales and wastage."},
+      {"risk": "Wrong location with low footfall", "solution": "Do a footfall count and trial pop-up before signing a long lease."},
+      {"risk": "Food-safety or licence non-compliance", "solution": "Complete food-safety registration and local permits before selling; keep certificates displayed."},
+      {"risk": "Wastage of perishables", "solution": "Prepare to order, use a small menu, track what sells by hour."}
+    ],
+    "kb": ["sole_proprietorship","partnership_firm","llp","private_limited","pan_account","udyam","gst","fssai","shops_establishment","trade_licence","fire_noc","eating_house","music_licence","trademark","pmegp","mudra","cgtmse","standup_india","pmfme","state_startup_mission","incubators"]
+  },
+  "retail_fashion": {
+    "label": "Retail & fashion (clothing, accessories, online stores)",
+    "keywords": ["clothing","clothes","apparel","fashion","boutique","garment","saree","shirt","t-shirt","tshirt","jewellery","jewelry","accessories","retail","reselling","dropshipping","ecommerce","e-commerce","footwear","thrift"],
+    "trend_keywords": ["online clothing", "boutique"],
+    "problem": "Helps customers find affordable or distinctive products without visiting many shops, either online or through a small local store.",
+    "feasibility": "Highly feasible at small scale through online or reseller models; a physical store needs more capital for rent and stock.",
+    "challenges": ["Inventory risk (unsold stock)", "Heavy competition from large marketplaces", "Returns and size/quality complaints", "Thin margins once ads and shipping are counted"],
+    "zero_budget_viability": "partial",
+    "zero_budget_summary": "A ₹0 start is possible through order-based models (take the order first, then buy), consignment or reselling on marketplaces, where you hold no stock. Registrations that need fees or business premises still apply as you grow.",
+    "capital": {"min_inr": 60000, "typical_max_inr": 1000000, "status": "planning estimate (NOT verified)", "basis": "Small stock + packaging + basic marketing for an online/home-based start up to a small physical store."},
+    "allocation": {"Opening inventory": 45, "Premises / setup": 15, "Licences & registration": 3, "Marketing": 15, "Packaging & logistics": 7, "Working capital": 10, "Contingency": 5},
+    "business_models": [
+      {"name": "Order-first reselling (no stock)", "revenue": "Post catalogue photos from suppliers (with permission), collect payment, then purchase and ship.", "fits": ["zero", "below_minimum"]},
+      {"name": "Consignment or marketplace seller", "revenue": "List supplier products on marketplaces/social shops; earn margin per sale.", "fits": ["zero", "below_minimum", "tight"]},
+      {"name": "Own-brand small batch", "revenue": "Design a small capsule collection and produce limited batches via a tailor or manufacturer.", "fits": ["tight", "comfortable"]},
+      {"name": "Physical boutique + online store", "revenue": "Store sales plus Instagram/WhatsApp ordering and marketplaces.", "fits": ["comfortable"]}
+    ],
+    "zero_budget_paths": [
+      {"action": "Survey 30+ target buyers on Instagram/WhatsApp about styles, price range and sizes", "cost_type": "free", "note": "Only needs your time."},
+      {"action": "Agree on supplier terms: photos with permission, pay-after-order or consignment", "cost_type": "needs_approval", "note": "Depends on suppliers agreeing; get terms in writing."},
+      {"action": "Start with an Instagram/WhatsApp catalogue and take advance payment before purchasing", "cost_type": "free", "note": "Uses customer advances. Be clear about delivery time and returns."},
+      {"action": "Create seller accounts on marketplaces that allow individuals to start selling", "cost_type": "needs_approval", "note": "Platform rules (GST, bank, fees/commission) vary; read them before applying."},
+      {"action": "Register Udyam (free) to become eligible for MSME schemes", "cost_type": "free", "note": "Optional but useful for loans and schemes."}
+    ],
+    "low_budget_paths": [
+      {"action": "Buy a small first batch (10–20 pieces) of the best-selling style only", "cost_type": "needs_money", "note": "Use pre-order feedback to choose which styles."}
+    ],
+    "validation_steps": ["Pre-sell 5–10 pieces before buying any stock", "Compare your target price with 10 similar listings", "Track which posts bring enquiries"],
+    "marketing": {
+      "free": ["Instagram Reels and styling posts", "WhatsApp Business catalogue", "Customer photo reviews and referrals", "Pinterest/Instagram collections"],
+      "low_cost": ["Micro-influencer product swaps", "Small boosted posts to a local audience", "Branded packaging stickers"],
+      "offline": ["College/office pop-up stalls and exhibitions", "Local WhatsApp community groups", "Tie-ups with tailors or salons"]
+    },
+    "risks": [
+      {"risk": "Unsold inventory", "solution": "Start order-first; reorder only proven styles."},
+      {"risk": "Returns and quality complaints", "solution": "Inspect before dispatch; state size charts and return policy clearly."},
+      {"risk": "Marketplace dependence and fee changes", "solution": "Build your own customer list (WhatsApp/Instagram) in parallel."},
+      {"risk": "Missing a mandatory tax registration when you scale or sell across states", "solution": "Check GST rules on the official portal before crossing thresholds or selling inter-state/through e-commerce."}
+    ],
+    "kb": ["sole_proprietorship","partnership_firm","llp","private_limited","pan_account","udyam","gst","shops_establishment","trade_licence","trademark","pmegp","mudra","cgtmse","standup_india","state_startup_mission","incubators"]
+  },
+  "tech_software": {
+    "label": "Technology & software (apps, SaaS, AI, web services)",
+    "keywords": ["software","app","saas","ai","platform","website","web","tech","technology","startup","automation","chatbot","analytics","developer","api","machine learning","fintech","edtech"],
+    "trend_keywords": ["saas india", "mobile app development"],
+    "problem": "Solves a repeatable problem with software, reaching many users at low marginal cost.",
+    "feasibility": "Very feasible to start at ₹0 because you can build with free tools and your own time; the hard part is finding paying users.",
+    "challenges": ["Distribution: getting the first 10 paying customers", "Competing with well-funded products", "Technical debt and time", "Data privacy and security obligations"],
+    "zero_budget_viability": "full",
+    "zero_budget_summary": "A ₹0 start is realistic: build a minimum product with free tiers and open-source tools, sell it as a service first, and earn before spending.",
+    "capital": {"min_inr": 0, "typical_max_inr": 500000, "status": "planning estimate (NOT verified)", "basis": "Founder time is the main cost. Paid cloud, domain, design and ads add money later."},
+    "allocation": {"Cloud, domain & tools": 20, "Design & prototyping": 15, "Marketing & outreach": 25, "Licences & registration": 5, "Working capital": 30, "Contingency": 5},
+    "business_models": [
+      {"name": "Service-first (freelance / custom build)", "revenue": "Charge clients for custom solutions; use earnings to fund your own product.", "fits": ["zero", "below_minimum", "tight", "comfortable"]},
+      {"name": "Pilot-first SaaS", "revenue": "Run paid pilots for 3–5 customers, then convert the common features into a subscription product.", "fits": ["zero", "below_minimum", "tight", "comfortable"]},
+      {"name": "Freemium / subscription", "revenue": "Free tier to attract users; paid plans for advanced features.", "fits": ["tight", "comfortable"]}
+    ],
+    "zero_budget_paths": [
+      {"action": "Interview 10 potential users and confirm they currently spend time or money on the problem", "cost_type": "free", "note": "Only needs your time."},
+      {"action": "Build an MVP using free tiers (static hosting, free database tiers, open-source libraries)", "cost_type": "free", "note": "Free tiers have limits; check each provider's current terms."},
+      {"action": "Sell a paid pilot or custom project before building the full product", "cost_type": "free", "note": "Earns your first revenue."},
+      {"action": "Apply to a college incubator or startup programme for mentoring and credits", "cost_type": "needs_approval", "note": "Selection-based; no guarantee."},
+      {"action": "Register Udyam (free) and open a current account when you receive payments", "cost_type": "free", "note": "Bank charges vary by bank."}
+    ],
+    "low_budget_paths": [
+      {"action": "Buy a domain and a paid cloud tier only after a customer commits", "cost_type": "needs_money", "note": "Keep fixed costs near zero until revenue starts."}
+    ],
+    "validation_steps": ["Landing page with waitlist (free tools) and 100 targeted visits", "5 customer interviews with a clear willingness-to-pay question", "Manual 'concierge' delivery before automating"],
+    "marketing": {
+      "free": ["LinkedIn posts and direct outreach", "Build-in-public posts and demos", "Open-source/GitHub presence", "Communities and forums where users ask for this"],
+      "low_cost": ["Domain and landing page", "Small targeted ad tests", "Product Hunt-style launches"],
+      "offline": ["College hackathons and meetups", "Direct meetings with local businesses", "Startup events and demo days"]
+    },
+    "risks": [
+      {"risk": "Building something nobody pays for", "solution": "Sell a pilot first; build only what paying users ask for."},
+      {"risk": "Founder burnout and slow progress", "solution": "Fix a weekly shipping goal; reduce scope."},
+      {"risk": "Data-protection and security mistakes", "solution": "Collect minimal data; use trusted auth; review applicable Indian data-protection rules before launch."},
+      {"risk": "Platform or free-tier changes", "solution": "Avoid lock-in; keep a migration path."}
+    ],
+    "kb": ["sole_proprietorship","partnership_firm","llp","private_limited","pan_account","udyam","gst","trademark","startup_india_dpiit","sisfs","mudra","cgtmse","state_startup_mission","incubators"]
+  },
+  "education_online": {
+    "label": "Education & tutoring (online classes, coaching, skill training)",
+    "keywords": ["tutoring","tutor","coaching","teaching","education","course","courses","classes","training","edtech","learning","school","skill","workshop"],
+    "trend_keywords": ["online tutoring", "online classes"],
+    "problem": "Gives learners affordable, flexible access to teaching or skill-building, often at times and places that suit them.",
+    "feasibility": "Very feasible online at low cost; credibility (results, reviews) is the main asset. Physical coaching centres need premises and may face state rules.",
+    "challenges": ["Building trust and getting the first students", "Competing with free and well-funded platforms", "Student retention", "Rules for physical coaching centres vary by state"],
+    "zero_budget_viability": "full",
+    "zero_budget_summary": "A ₹0 start is realistic for online tutoring: use free video and scheduling tools, start with a small batch, and collect fees in advance.",
+    "capital": {"min_inr": 5000, "typical_max_inr": 300000, "status": "planning estimate (NOT verified)", "basis": "Basic equipment, a tablet/mic, simple marketing; higher if you open a physical centre."},
+    "allocation": {"Equipment & tools": 25, "Content & materials": 20, "Marketing": 25, "Licences & registration": 5, "Working capital": 20, "Contingency": 5},
+    "business_models": [
+      {"name": "Small-batch online tutoring", "revenue": "Monthly fees per student or batch, collected in advance.", "fits": ["zero", "below_minimum", "tight", "comfortable"]},
+      {"name": "Recorded course + live doubt sessions", "revenue": "One-time or subscription course sales plus paid live sessions.", "fits": ["tight", "comfortable"]},
+      {"name": "Physical coaching centre", "revenue": "Fees from regular classroom batches.", "fits": ["comfortable"]}
+    ],
+    "zero_budget_paths": [
+      {"action": "Offer a free demo class to 10–15 students and collect feedback", "cost_type": "free", "note": "Your time only."},
+      {"action": "Teach online using free video-meeting and free scheduling/note tools", "cost_type": "free", "note": "Free-tier limits (meeting length, recording) apply."},
+      {"action": "Collect the first month's fee in advance via UPI", "cost_type": "free", "note": "Bank/UPI charges may apply for some account types; check with your bank."},
+      {"action": "Get testimonials and referrals from the first batch", "cost_type": "free", "note": "Best free marketing for tutors."},
+      {"action": "Check state rules before opening a physical centre", "cost_type": "needs_approval", "note": "State-level requirements vary; confirm with the state education department."}
+    ],
+    "low_budget_paths": [
+      {"action": "Add a basic mic/lighting and a pen tablet to improve teaching quality", "cost_type": "needs_money", "note": "Upgrade only after paying students arrive."}
+    ],
+    "validation_steps": ["Run 2 free demo sessions and ask for honest feedback", "Pre-sell a 4-week batch to 5 students", "Check what 5 similar tutors charge"],
+    "marketing": {
+      "free": ["Instagram/YouTube short lessons", "WhatsApp groups of parents/students", "Student testimonials and referrals", "Free demo classes"],
+      "low_cost": ["Simple website or Google Business Profile", "Small local ads", "Printed pamphlets"],
+      "offline": ["Notice boards and school/college tie-ups", "Parent meetups", "Local libraries and community centres"]
+    },
+    "risks": [
+      {"risk": "Low student retention", "solution": "Share progress reports; keep batches small; collect feedback monthly."},
+      {"risk": "Free alternatives reduce willingness to pay", "solution": "Offer personal attention, doubt-solving and accountability rather than just content."},
+      {"risk": "Regulatory rules for physical centres", "solution": "Confirm requirements with the state authority before renting premises."},
+      {"risk": "Payment disputes/refunds", "solution": "State refund policy in writing before the batch begins."}
+    ],
+    "kb": ["sole_proprietorship","partnership_firm","llp","private_limited","pan_account","udyam","gst","shops_establishment","sector_specific","trademark","startup_india_dpiit","mudra","state_startup_mission","incubators"]
+  },
+  "services_local": {
+    "label": "Local services (salon, cleaning, repair, photography, events)",
+    "keywords": ["salon","spa","cleaning","repair","laundry","photography","studio","gym","fitness","yoga","event","wedding","planner","delivery","logistics","consulting","agency","travel","tour","pet","care","tailoring service","plumbing","electrician"],
+    "trend_keywords": ["home services", "local services"],
+    "problem": "Saves customers time by providing a skilled service on demand, at home or nearby.",
+    "feasibility": "Feasible with low startup cost because your skill is the main asset; growth depends on reputation and repeat customers.",
+    "challenges": ["Building trust and reviews", "Irregular demand", "Dependence on a few skilled people", "Safety, quality and liability"],
+    "zero_budget_viability": "partial",
+    "zero_budget_summary": "A ₹0 start is possible if you already have the skill and basic tools: begin with a few paid customers from your network, then reinvest. Premises, equipment or insurance cost money as you scale.",
+    "capital": {"min_inr": 30000, "typical_max_inr": 800000, "status": "planning estimate (NOT verified)", "basis": "Tools/equipment and basic marketing for a home-based start; higher for a studio or salon with premises."},
+    "allocation": {"Tools & equipment": 35, "Premises / setup": 15, "Licences & registration": 4, "Marketing": 15, "Working capital": 25, "Contingency": 6},
+    "business_models": [
+      {"name": "Skill-based home service", "revenue": "Charge per visit/job; start from your network and referrals.", "fits": ["zero", "below_minimum", "tight", "comfortable"]},
+      {"name": "Subscription / package plans", "revenue": "Monthly packages for repeat services (e.g. weekly cleaning).", "fits": ["tight", "comfortable"]},
+      {"name": "Studio or shop-based service", "revenue": "Walk-in and appointment-based services from a fixed location.", "fits": ["comfortable"]}
+    ],
+    "zero_budget_paths": [
+      {"action": "Offer your service to 5 people in your network at an introductory price and request reviews", "cost_type": "free", "note": "Builds proof."},
+      {"action": "Use free listings (Google Business Profile, WhatsApp Business) to be found locally", "cost_type": "free", "note": "No cost; takes setup time."},
+      {"action": "Take a small advance for jobs requiring materials", "cost_type": "free", "note": "Uses customer money."},
+      {"action": "Check whether your service needs any professional or sector-specific permission", "cost_type": "needs_approval", "note": "Varies by activity and state; confirm with the authority."}
+    ],
+    "low_budget_paths": [
+      {"action": "Buy only the tools needed for the first 5 jobs", "cost_type": "needs_money", "note": "Rent expensive equipment where possible."}
+    ],
+    "validation_steps": ["Complete 5 paid jobs and note time/cost per job", "Ask each customer for a review and a referral", "Compare your pricing with 5 local providers"],
+    "marketing": {
+      "free": ["Google Business Profile", "WhatsApp Business and status posts", "Before/after photos on Instagram", "Referral incentives paid after the job"],
+      "low_cost": ["Local Facebook/Instagram boosts", "Visiting cards and a banner", "Listings on local service directories"],
+      "offline": ["Apartment/RWA notice boards", "Tie-ups with local shops", "Word of mouth in your community"]
+    },
+    "risks": [
+      {"risk": "Irregular income", "solution": "Offer packages/subscriptions; keep an emergency fund."},
+      {"risk": "Quality complaints", "solution": "Use checklists and collect feedback after each job."},
+      {"risk": "Liability or safety issues", "solution": "Check whether insurance or safety rules apply to your service."},
+      {"risk": "Over-dependence on you", "solution": "Document processes and train helpers before scaling."}
+    ],
+    "kb": ["sole_proprietorship","partnership_firm","llp","private_limited","pan_account","udyam","gst","shops_establishment","trade_licence","sector_specific","trademark","pmegp","mudra","cgtmse","standup_india","state_startup_mission","incubators"]
+  },
+  "manufacturing_handmade": {
+    "label": "Manufacturing & handmade products (candles, soaps, crafts, small units)",
+    "keywords": ["manufacturing","handmade","handicraft","craft","candle","soap","cosmetic","furniture","packaging","printing","stitching","tailoring","pottery","bag","detergent","agarbatti","incense","factory","production"],
+    "trend_keywords": ["handmade products", "small business manufacturing"],
+    "problem": "Makes products locally that customers want for quality, price, design or sustainability reasons.",
+    "feasibility": "Feasible at small scale from home or a rented shed; equipment, raw materials and product-specific rules drive the cost.",
+    "challenges": ["Raw material cost and quality", "Product-specific standards and approvals", "Selling and distribution", "Working capital tied up in stock"],
+    "zero_budget_viability": "limited",
+    "zero_budget_summary": "At ₹0 you can begin only with tiny hand-made batches funded by pre-orders using materials you already have. Equipment, raw materials and any product-specific approvals need money.",
+    "capital": {"min_inr": 50000, "typical_max_inr": 1500000, "status": "planning estimate (NOT verified)", "basis": "Small tools, raw materials and packaging for home-based production up to a small rented unit."},
+    "allocation": {"Equipment & tools": 30, "Raw materials": 25, "Premises / setup": 10, "Licences & registration": 4, "Packaging & branding": 10, "Marketing": 10, "Working capital": 6, "Contingency": 5},
+    "business_models": [
+      {"name": "Pre-order made-to-order batches", "revenue": "Customers pay in advance; you buy materials for each batch.", "fits": ["zero", "below_minimum"]},
+      {"name": "Marketplace and social selling", "revenue": "Sell on marketplaces and Instagram/WhatsApp; earn margin per unit.", "fits": ["zero", "below_minimum", "tight"]},
+      {"name": "Small unit with wholesale + retail", "revenue": "Supply shops and sell direct to customers from a small production unit.", "fits": ["tight", "comfortable"]}
+    ],
+    "zero_budget_paths": [
+      {"action": "Make a small sample set from materials you already have and photograph it well", "cost_type": "free", "note": "Only what you already own."},
+      {"action": "Test demand with 20+ people before buying more materials", "cost_type": "free", "note": "WhatsApp/Instagram polls."},
+      {"action": "Take advance orders and buy materials from the advances", "cost_type": "free", "note": "Uses customer money."},
+      {"action": "Check product-specific rules (e.g. food, cosmetics, electricals have standards)", "cost_type": "needs_approval", "note": "Requirements vary by product; confirm with the relevant authority."},
+      {"action": "Apply for credit-linked support (PMEGP/Mudra) with a project report", "cost_type": "needs_approval", "note": "Depends on eligibility and bank approval."}
+    ],
+    "low_budget_paths": [
+      {"action": "Buy only the tools needed for the first product line", "cost_type": "needs_money", "note": "Avoid bulk raw-material purchases until orders are steady."}
+    ],
+    "validation_steps": ["Pre-sell 20 units", "Cost each unit (materials + time + packaging)", "Test 2 price points"],
+    "marketing": {
+      "free": ["Instagram/YouTube making-of videos", "WhatsApp catalogue", "Customer reviews with photos", "Gifting-occasion posts"],
+      "low_cost": ["Branded packaging and labels", "Marketplace listing optimisation", "Small local ad tests"],
+      "offline": ["Craft fairs and exhibitions", "Tie-ups with gift shops and cafés", "Corporate gifting enquiries"]
+    },
+    "risks": [
+      {"risk": "Raw material price swings", "solution": "Buy in small lots; keep two suppliers."},
+      {"risk": "Product-safety or labelling non-compliance", "solution": "Confirm applicable standards before selling; label correctly."},
+      {"risk": "Stock piling up", "solution": "Produce to order; track slow movers."},
+      {"risk": "Environmental or local permissions for production", "solution": "Check local and pollution-control requirements before scaling."}
+    ],
+    "kb": ["sole_proprietorship","partnership_firm","llp","private_limited","pan_account","udyam","gst","trade_licence","pollution_consent","sector_specific","trademark","pmegp","mudra","cgtmse","standup_india","pmfme","state_startup_mission","incubators"]
+  },
+  "general": {
+    "label": "General business idea",
+    "keywords": [],
+    "trend_keywords": ["small business india"],
+    "problem": "Addresses a customer need that your idea describes; the roadmap below uses general small-business guidance because the idea did not match a specific category.",
+    "feasibility": "Depends on the specifics. Validate demand with real customers before spending money.",
+    "challenges": ["Unclear demand until tested", "Competition you may not know about", "Cash flow in the first months", "Legal requirements that depend on the exact activity"],
+    "zero_budget_viability": "partial",
+    "zero_budget_summary": "At ₹0, start by testing demand with real customers and selling a small version of the idea before spending money.",
+    "capital": {"min_inr": 50000, "typical_max_inr": 1000000, "status": "planning estimate (NOT verified)", "basis": "Generic small-business range. Replace with real quotes for your activity."},
+    "allocation": {"Equipment / setup": 30, "Inventory / materials": 20, "Licences & registration": 4, "Marketing": 15, "Working capital": 26, "Contingency": 5},
+    "business_models": [
+      {"name": "Test-first minimum offering", "revenue": "Sell a small version of the idea to early customers and reinvest the earnings.", "fits": ["zero", "below_minimum", "tight", "comfortable"]},
+      {"name": "Scaled operation", "revenue": "Expand locations, products or channels once demand is proven.", "fits": ["comfortable"]}
+    ],
+    "zero_budget_paths": [
+      {"action": "Interview 10–20 likely customers and record what they would pay", "cost_type": "free", "note": "Your time only."},
+      {"action": "Sell a very small version of the offering with advance payment", "cost_type": "free", "note": "Uses customer money."},
+      {"action": "Register Udyam (free) if you operate as a micro enterprise", "cost_type": "free", "note": "Optional but useful."},
+      {"action": "Check which licences apply to your exact activity", "cost_type": "needs_approval", "note": "Confirm with the relevant authority."}
+    ],
+    "low_budget_paths": [
+      {"action": "Spend only on what a paying customer has asked for", "cost_type": "needs_money", "note": "Keep fixed costs low."}
+    ],
+    "validation_steps": ["Talk to 10+ potential customers", "Sell one small paid trial", "Compare with 5 alternatives customers use today"],
+    "marketing": {
+      "free": ["WhatsApp and Instagram outreach", "Referrals from first customers", "Google Business Profile if you have a location"],
+      "low_cost": ["Simple branding and flyers", "Small local ad tests"],
+      "offline": ["Local events and word of mouth", "Tie-ups with complementary businesses"]
+    },
+    "risks": [
+      {"risk": "Building for a market that does not exist", "solution": "Pre-sell before investing."},
+      {"risk": "Running out of cash", "solution": "Keep costs variable; hold a contingency."},
+      {"risk": "Missing legal requirements", "solution": "Confirm licences for your exact activity with the relevant authority."}
+    ],
+    "kb": ["sole_proprietorship","partnership_firm","llp","private_limited","pan_account","udyam","gst","shops_establishment","trade_licence","sector_specific","trademark","pmegp","mudra","cgtmse","standup_india","startup_india_dpiit","state_startup_mission","incubators"]
+  }
+}
